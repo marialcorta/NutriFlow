@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NutriFlow</title>
+    <!-- CRÍTICO: Esto carga el framework Tailwind CSS para que los estilos funcionen -->
+    <script src="https://cdn.tailwindcss.com"></script> 
+    <style>
+      /* Asegura que la aplicación ocupe toda la altura de la pantalla */
+      #root {
+        min-height: 100vh; 
+        display: flex;
+        flex-direction: column;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- CRÍTICO: Este es el contenedor donde se monta tu aplicación de React -->
+    <div id="root"></div>
+    
+    <!-- CRÍTICO: Esto inicia tu código JavaScript (main.jsx) -->
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
